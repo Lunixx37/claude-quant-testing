@@ -74,7 +74,7 @@ Referenz {}: A E=+0.153 (n=901), B E=-0.064 (n=464)
   Ziel: keines
     {"tgt": 2}                       A: n= 956 E=+0.086 S=  +82.0 | B: n= 485 E=+0.067 S= +32.4  
   Spaetester Ausstieg
-    {"exit_t": 300}                  A: n= 901 E=+0.187 S= +168.5 | B: n= 464 E=+0.121 S= +56.2  besser, aber ohne Plateau
+    {"exit_t": 300}                  A: n= 780 E=+0.032 S=  +25.2 | B: n= 418 E=-0.047 S= -19.5  
     {"exit_t": 360}                  A: n= 901 E=+0.113 S= +101.6 | B: n= 464 E=-0.049 S= -22.7  
     {"exit_t": 480}                  A: n= 901 E=+0.132 S= +118.6 | B: n= 464 E=-0.043 S= -20.2  
     {"exit_t": 599}                  A: n= 901 E=+0.153 S= +138.1 | B: n= 464 E=-0.064 S= -29.8  REF
@@ -164,7 +164,7 @@ Referenz {"liq": 2}: A E=+0.182 (n=840), B E=-0.055 (n=437)
   Ziel: keines
     {"tgt": 2}                       A: n= 897 E=+0.129 S= +116.1 | B: n= 454 E=+0.182 S= +82.7  
   Spaetester Ausstieg
-    {"exit_t": 300}                  A: n= 840 E=+0.244 S= +205.3 | B: n= 437 E=+0.207 S= +90.4  besser, aber ohne Plateau
+    {"exit_t": 300}                  A: n= 699 E=+0.056 S=  +39.3 | B: n= 370 E=-0.064 S= -23.8  
     {"exit_t": 360}                  A: n= 840 E=+0.134 S= +112.8 | B: n= 437 E=-0.016 S=  -7.1  
     {"exit_t": 480}                  A: n= 840 E=+0.166 S= +139.4 | B: n= 437 E=-0.028 S= -12.3  
     {"exit_t": 599}                  A: n= 840 E=+0.182 S= +152.7 | B: n= 437 E=-0.055 S= -23.9  REF

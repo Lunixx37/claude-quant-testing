@@ -220,6 +220,8 @@ def _exit(O, H, L, C, i0, e, st, tg, limit_fill, exit_t, be_r, part_r, part_f):
         if be_r > 0 and not be_on and C[i] >= e + be_r * r:
             stop = max(stop, e)
             be_on = True
+    if exit_t <= i0:
+        return 0.0, i0, 2
     j = exit_t
     while j > i0 and np.isnan(C[j]):
         j -= 1
@@ -230,6 +232,7 @@ def _exit(O, H, L, C, i0, e, st, tg, limit_fill, exit_t, be_r, part_r, part_f):
 def _run(O, H, L, C, atr, K, onl, pdl, onh, pdh, mo, rth_o, pdc, pdo, zbl, zbh, zsl, zsh, tick, cost, ok,
          depth, liq, trig, t_end, bias, minrisk, maxrisk, stopbuf, tgt, minrr, rr, exit_t, be_r, part_r, part_f, side):
     n = O.shape[0]
+    t_end = min(t_end, exit_t)      # kein Einstieg nach dem spaetesten Ausstieg (sonst Blick in die Vergangenheit)
     res = np.full((n, 8), np.nan)    # Richtung, Einstiegsminute, Einstieg, Stop, Ziel, Ausstiegsminute, R, Grund
     for d in range(n):
         if not ok[d]:
