@@ -1,0 +1,85 @@
+{
+ "params": {
+  "depth": 0.05,
+  "liq": 2,
+  "trig": 0,
+  "t_end": 360,
+  "bias": 5,
+  "minrisk": 0.0,
+  "maxrisk": 0.0,
+  "stopbuf": 0.0,
+  "tgt": 0,
+  "minrr": 3.0,
+  "rr": 3.0,
+  "exit_t": 599,
+  "be_r": 0.0,
+  "part_r": 0.0,
+  "part_f": 0.5,
+  "side": 0
+ },
+ "changes": {
+  "liq": 2,
+  "bias": 5
+ },
+ "n_tested": 117,
+ "cfd": {
+  "A": {
+   "n": 281,
+   "per_week": 1.4134808853118712,
+   "E": 0.25822380779123594,
+   "sum": 72.5608899893373,
+   "hit": 0.2704626334519573,
+   "t": 1.829307975554347
+  },
+  "B": {
+   "n": 166,
+   "per_week": 1.656686626746507,
+   "E": 0.10746614438214593,
+   "sum": 17.839379967436223,
+   "hit": 0.24096385542168675,
+   "t": 0.56590640757629
+  }
+ },
+ "note": "Eingefroren VOR jedem NQ-Lauf der veraenderten Regeln. 'params' = Auswahl nach den Regeln in po3_optimize.py. 'exploratory' = Kandidaten, die in A und B besser waren, aber die Plateau-Regel nicht bestanden haben (oder Zielvarianten ausserhalb der Regel); sie werden auf NQ nur zur Information mitgezeigt.",
+ "exploratory": {
+  "frozen+exit_11:00": {
+   "depth": 0.05,
+   "liq": 2,
+   "trig": 0,
+   "t_end": 360,
+   "bias": 5,
+   "minrisk": 0.0,
+   "maxrisk": 0.0,
+   "stopbuf": 0.0,
+   "tgt": 0,
+   "minrr": 3.0,
+   "rr": 3.0,
+   "exit_t": 300,
+   "be_r": 0.0,
+   "part_r": 0.0,
+   "part_f": 0.5,
+   "side": 0
+  },
+  "frozen+kein_Ziel": {
+   "depth": 0.05,
+   "liq": 2,
+   "trig": 0,
+   "t_end": 360,
+   "bias": 5,
+   "minrisk": 0.0,
+   "maxrisk": 0.0,
+   "stopbuf": 0.0,
+   "tgt": 2,
+   "minrr": 3.0,
+   "rr": 3.0,
+   "exit_t": 599,
+   "be_r": 0.0,
+   "part_r": 0.0,
+   "part_f": 0.5,
+   "side": 0
+  },
+  "base+exit_11:00": {
+   "exit_t": 300
+  }
+ }
+}

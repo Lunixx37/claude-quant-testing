@@ -1,0 +1,23 @@
+10:00-PO3-Modell, Basisregeln (siehe po3_engine.py)
+
+=== NQ  (2023-01-17 bis 2025-12-11, 721 Handelstage)
+Gesamt          Trades   665 (4.61/Woche, L 287 / S 378) | Treffer  19.7 % | Ø Gewinn +3.67 R, Ø Verlust -1.04 R | E -0.109 R | Summe   -72.2 R | PF 0.87 | t -1.33 | MaxDD -111.2 R | Verlustserie 26 | Stop Median 27.5 Pkt (0.091 ATR)
+Long            Trades   287 (1.99/Woche, L 287 / S 0) | Treffer  23.0 % | Ø Gewinn +3.40 R, Ø Verlust -1.02 R | E -0.006 R | Summe    -1.7 R | PF 0.99 | t -0.05 | MaxDD -42.9 R | Verlustserie 15 | Stop Median 30.8 Pkt (0.107 ATR)
+Short           Trades   378 (2.62/Woche, L 0 / S 378) | Treffer  17.2 % | Ø Gewinn +3.95 R, Ø Verlust -1.05 R | E -0.187 R | Summe   -70.5 R | PF 0.78 | t -1.68 | MaxDD -86.5 R | Verlustserie 23 | Stop Median 24.5 Pkt (0.080 ATR)
+Ausgang: Stop 528, Ziel 86, Zeit 51
+Ø R je Ausgang: Stop -1.04, Zeit +1.72, Ziel +4.55
+Jahr: 2023: n=228 E=+0.018 S=+4.1 | 2024: n=227 E=-0.054 S=-12.3 | 2025: n=210 E=-0.305 S=-64.1
+Einstiegszeit (10-Min-Block): 10:0x: n=151 E=-0.07 | 10:1x: n=171 E=-0.15 | 10:2x: n=96 E=-0.03 | 10:3x: n=74 E=-0.08 | 10:4x: n=41 E=+0.40 | 10:5x: n=38 E=+0.34 | 11:0x: n=26 E=-0.76 | 11:1x: n=19 E=-0.48 | 11:2x: n=14 E=-0.73 | 11:3x: n=16 E=-0.38 | 11:4x: n=10 E=-0.71 | 11:5x: n=9 E=-0.31
+Geplantes CRV: 3-4: n=278.0 Treffer=21% E=-0.18 | 4-6: n=215.0 Treffer=21% E=-0.07 | 6-10: n=134.0 Treffer=17% E=+0.01 | >10: n=38.0 Treffer=11% E=-0.23
+Kosten je Trade (CFD skaliert): 0 Pkt: E -0.065 | 1 Pkt: E -0.109 | 2 Pkt: E -0.152 | 3 Pkt: E -0.196
+
+=== CFD  (2016-12-05 bis 2022-12-30, 1495 Handelstage)
+Gesamt          Trades  1365 (4.57/Woche, L 602 / S 763) | Treffer  23.5 % | Ø Gewinn +3.70 R, Ø Verlust -1.03 R | E +0.079 R | Summe  +108.2 R | PF 1.10 | t +1.32 | MaxDD -46.6 R | Verlustserie 27 | Stop Median 13.7 Pkt (0.086 ATR)
+Long            Trades   602 (2.01/Woche, L 602 / S 0) | Treffer  26.6 % | Ø Gewinn +3.25 R, Ø Verlust -1.03 R | E +0.108 R | Summe   +64.7 R | PF 1.14 | t +1.24 | MaxDD -42.8 R | Verlustserie 18 | Stop Median 17.2 Pkt (0.098 ATR)
+Short           Trades   763 (2.55/Woche, L 0 / S 763) | Treffer  21.1 % | Ø Gewinn +4.14 R, Ø Verlust -1.04 R | E +0.057 R | Summe   +43.5 R | PF 1.07 | t +0.69 | MaxDD -50.3 R | Verlustserie 22 | Stop Median 11.1 Pkt (0.078 ATR)
+Ausgang: Stop 1025, Ziel 218, Zeit 122
+Ø R je Ausgang: Stop -1.04, Zeit +1.55, Ziel +4.54
+Jahr: 2016: n=17 E=+0.274 S=+4.7 | 2017: n=212 E=+0.163 S=+34.6 | 2018: n=227 E=-0.018 S=-4.0 | 2019: n=216 E=-0.027 S=-5.8 | 2020: n=229 E=+0.474 S=+108.7 | 2021: n=228 E=-0.086 S=-19.6 | 2022: n=236 E=-0.043 S=-10.3
+Einstiegszeit (10-Min-Block): 10:0x: n=287 E=+0.16 | 10:1x: n=346 E=-0.10 | 10:2x: n=218 E=+0.02 | 10:3x: n=152 E=+0.24 | 10:4x: n=113 E=+0.23 | 10:5x: n=82 E=-0.10 | 11:0x: n=56 E=+0.08 | 11:1x: n=30 E=+0.56 | 11:2x: n=28 E=+0.48 | 11:3x: n=17 E=-0.13 | 11:4x: n=15 E=+0.60 | 11:5x: n=21 E=-0.23
+Geplantes CRV: 3-4: n=524.0 Treffer=30% E=+0.12 | 4-6: n=469.0 Treffer=22% E=+0.05 | 6-10: n=290.0 Treffer=21% E=+0.31 | >10: n=82.0 Treffer=4% E=-0.79
+Kosten je Trade (CFD skaliert): 0 Pkt: E +0.122 | 1 Pkt: E +0.079 | 2 Pkt: E +0.037 | 3 Pkt: E -0.006
